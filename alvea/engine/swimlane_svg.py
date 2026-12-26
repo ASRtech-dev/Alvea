@@ -1,4 +1,4 @@
-"""ALVEA v4.0 Native Python BPMN 2.0 Swimlane SVG Layout Engine.
+"""ALVEA v4.0 native Python layout engine for BPMN-style swimlane SVGs.
 
 Renders true executive BPMN Swimlane diagrams directly from ProcessGraph + GraphAnalytics:
   - Horizontal full-width swimlane rows stacked vertically (LR) or vertical columns (TD)
@@ -152,7 +152,7 @@ def _edge_pill_style(label: str, is_loop: bool) -> tuple[str, str, str]:
 
 
 class SwimlaneSVGRenderer:
-    """Executive BPMN 2.0 Swimlane SVG generator backed by NetworkX DAG layering."""
+    """BPMN-style swimlane SVG generator backed by NetworkX DAG layering."""
 
     def render(
         self,
@@ -349,7 +349,7 @@ class SwimlaneSVGRenderer:
             f'<text x="{_fmt(PAD_X)}" y="31" font-family="Inter, Segoe UI, Arial, sans-serif" '
             f'font-size="16" font-weight="700" fill="#0F172A">{_xml_safe(graph.title, 92)}</text>',
             f'<text x="{_fmt(total_w - PAD_X)}" y="31" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" '
-            f'font-size="11" font-weight="600" fill="#64748B">BPMN 2.0 Swimlane · Left → Right</text>',
+            f'font-size="11" font-weight="600" fill="#64748B">BPMN-style swimlane · Left → Right</text>',
         ]
 
         # 1. Swimlane Bands (Full Width, Stacked Top-to-Bottom)
@@ -652,7 +652,7 @@ class SwimlaneSVGRenderer:
             f'<text x="{_fmt(PAD_X)}" y="31" font-family="Inter, Segoe UI, Arial, sans-serif" '
             f'font-size="16" font-weight="700" fill="#0F172A">{_xml_safe(graph.title, 92)}</text>',
             f'<text x="{_fmt(total_w - PAD_X)}" y="31" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" '
-            f'font-size="11" font-weight="600" fill="#64748B">BPMN 2.0 Swimlane · Top → Down</text>',
+            f'font-size="11" font-weight="600" fill="#64748B">BPMN-style swimlane · Top → Down</text>',
         ]
 
         board_h = total_h - PAD_TOP - PAD_BOTTOM

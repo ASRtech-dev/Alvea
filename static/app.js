@@ -1,6 +1,6 @@
 /**
  * ALVEA v4.0 — Process Architecture & Intelligence Studio
- * Vanilla JS client (True BPMN Swimlane SVG, No-Code Visual Builder, English default, CSP strict 'self', zero innerHTML XSS).
+ * Vanilla JS client (BPMN-style swimlane SVG, No-Code Visual Builder, English default, CSP strict 'self', zero innerHTML XSS).
  */
 (() => {
   "use strict";
@@ -958,7 +958,7 @@
     const meta = state.currentMeta || {};
     const modeTag = state.rendererMode === "bpmn" ? "BPMN Swimlane" : "Mermaid";
     el.telemetryText.textContent = `${meta.provider_name || "ALVEA"} · ${meta.model || ""} · ${meta.elapsed_ms ?? 0} ms · ${modeTag} (${state.direction})`;
-    setStatus("ok", "True BPMN Swimlane, Executive Report & SOP rendered.");
+    setStatus("ok", "Swimlane diagram, report and SOP are ready.");
   }
 
   async function renderActiveDiagram() {
