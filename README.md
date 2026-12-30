@@ -68,7 +68,7 @@ Tests: `python -m unittest discover -s tests` (39).
 
 ## Who made it
 
-**Alejandro Sánchez Ramírez**, process analyst in Berlin. For four years I worked with procedures, quality checks and escalations for 14 European markets. Now I also build the automation.
+**Alejandro Sánchez Ramírez**, AI Agents & Automation Specialist in Berlin. For four years I worked with procedures, quality checks and escalations for 14 European markets. Now I also build the automation.
 
 I am looking for a role in process automation, AI operations or knowledge management in Berlin, and I am available now.
 [LinkedIn](https://www.linkedin.com/in/sralejandrodeutschland/) · [Portfolio](https://asrtech-dev.github.io) · [Nexus Command](https://github.com/ASRtech-dev/nexus-command), the larger workspace for the same kind of work
